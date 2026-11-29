@@ -13,6 +13,15 @@ The following two modules were integrated:
 - sorts/merge_sort.py
 - searches/binary_search.py
 
+## Integration Test
+- integration_tests/test_merge_sort_binary_search.py
+
+## Running Integration Tests
+```bash
+uv run --group test python -m pytest \
+ integration_tests/test_merge_sort_binary_search.py -v 
+```
+
 Four Integration Tests:
 
 | Test Case | Expected Result | Actual Result | Status |
