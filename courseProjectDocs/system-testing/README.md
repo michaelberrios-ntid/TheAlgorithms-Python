@@ -1,11 +1,11 @@
 # System Test Execution
 
-## How to run `sorting_comparison`
+## How to run 
 1. Ensure jupyter is installed on your repository
 ```
 uv add --dev jupyter
 ```
-2. Open `sorting_comparison.ipynb`
+2. Open desired `.ipynb` file
 3. Run jupyter server
 ```angular2html
 uv run --with jupyter jupyter lab
