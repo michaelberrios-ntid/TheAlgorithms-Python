@@ -16,11 +16,6 @@ The following two modules were integrated:
 ## Integration Test
 - integration_tests/test_merge_sort_binary_search.py
 
-## Running Integration Tests
-```bash
-uv run --group test python -m pytest \
- integration_tests/test_merge_sort_binary_search.py -v 
-```
 
 Four Integration Tests:
 
@@ -33,4 +28,26 @@ Four Integration Tests:
 
 
 **author**: Daniel Arcega
-...
+
+## Rationale
+As stated earlier, there is no integration between modules.
+
+`bucket_sort` and `smallest_range` have complimentary functionality.
+`smallest_range` takes in multiple **sorted** lists of numbers, and returns the smallest number range
+that contains at least one value from each list. Notably, it requires the lists be sorted.
+Therefore, `bucket_sort` is used to sort the lists beforehand
+
+## Data Collection
+The arrays used for testing were manually created in order to target specific test cases.
+1. A list of standard lists
+2. A list of single-length lists
+3. A list of empty lists
+4. A lists with multiple smallest ranges
+
+### Test Cases
+| Test Case | Expected Result   | Actual Result     | Status |
+|-----------|-------------------|-------------------|--------|
+| IT-05     | [4,6]             | [4,6]             | Passed |
+| IT-06     | [1,100]           | [1,100]           | Passed |
+| IT-07     | Raises IndexError | Raises IndexError | Passed |
+| IT-08     | [1,1]             | [1,1]             | Passed |
