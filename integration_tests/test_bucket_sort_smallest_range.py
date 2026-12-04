@@ -25,7 +25,7 @@ def test_bucket_sort_smallest_range():
         collection[i] = bucket_sort(collection[i])
     assert collection == SORTED_CASE_1
 
-    solution = bucket_sort(collection)
+    solution = smallest_range(collection)
 
     assert solution == [4,6]
 
@@ -39,7 +39,7 @@ def test_single_lists():
         collection[i] = bucket_sort(collection[i])
     assert collection == CASE_2
 
-    solution = bucket_sort(collection)
+    solution = smallest_range(collection)
     assert solution == [1,100]
 
 def test_empty_lists():
