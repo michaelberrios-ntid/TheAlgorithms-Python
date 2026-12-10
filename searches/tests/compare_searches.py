@@ -50,7 +50,7 @@ def compare_searches(searches: list, numbers: list) -> list:
         if overflow:
             results.append("-1")
         else:
-            results.append(sum(times) / len(times))
+            results.append(sum(times) / len(times) * 100) #Time in ms
 
     return results
 
@@ -75,7 +75,7 @@ if __name__ == "__main__":
     for i in range(len(UNSORTED_SEARCHES)):
         records.append([UNSORTED_SEARCHES[i].__name__, unsorted_results_1K[i], unsorted_results_10K[i], unsorted_results_100K[i],
                         unsorted_results_1mil[i], unsorted_results_10mil[i]])
-    print("Unsorted algorithm results:")
+    print("Unsorted algorithm results in ms:")
     print(tabulate(records, headers=headers, tablefmt="grid"))
 
     sorted_results_1K = compare_searches(SORTED_SEARCHES, sorted(thousand))
@@ -88,5 +88,5 @@ if __name__ == "__main__":
         records.append(
             [SORTED_SEARCHES[i].__name__, sorted_results_1K[i], sorted_results_10K[i], sorted_results_100K[i],
         sorted_results_1mil[i], sorted_results_10mil[i]])
-    print("Sorted algorithm results:")
+    print("Sorted algorithm results in ms:")
     print(tabulate(records, headers=headers, tablefmt="grid"))
