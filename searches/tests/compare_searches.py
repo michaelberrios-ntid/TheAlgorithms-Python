@@ -50,7 +50,7 @@ def compare_searches(searches: list, numbers: list) -> list:
         if overflow:
             results.append("-1")
         else:
-            results.append(sum(times) / len(times) * 100) #Time in ms
+            results.append(sum(times) / len(times) * 1000) #Time in ms
 
     return results
 
