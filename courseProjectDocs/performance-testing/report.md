@@ -45,26 +45,25 @@ list of values or not.
 -1 means that the designated recursive limit was reached
 ### Unsorted Search Algorithm Results (ms)
 
-| Method                           | Thousand | Ten-Thousand | Hundred-Thousand | Million | Ten-Million |
-|----------------------------------|---------:|-------------:|-----------------:|---------:|------------:|
-| `linear_search`                  | 0.00012688 | 0.0248626 | 0.140046 | 4.15766 | 84.3871 |
-| `double_linear_search`           | 0.00011719 | 0.0192453 | 0.178809 | 4.49239 | 42.6501 |
-| `recursive_double_linear_search` | 0.00011339 | -1 | -1 | -1 | -1 |
-| `sentinel_linear_search`         | 9.92201e-05 | 0.0173975 | 0.114773 | 4.38778 | 94.1899 |
-| `quick_select`                   | 0.0235048 | 0.11896 | 1.43114 | 40.7402 | 562.816 |
-
+| Method | Thousand | Ten-Thousand | Hundred-Thousand | Million | Ten-Million |
+|--------|---------:|-------------:|-----------------:|---------:|------------:|
+| `linear_search` | 0.001021 | 0.131579 | 2.41438 | 41.2062 | 793.088 |
+| `double_linear_search` | 0.0008926 | 0.111202 | 2.87552 | 44.0179 | 413.729 |
+| `search` | 0.0009546 | -1 | -1 | -1 | -1 |
+| `sentinel_linear_search` | 0.0008274 | 0.105874 | 2.08644 | 43.1913 | 818.636 |
+| `quick_select` | 0.162338 | 1.79231 | 16.9433 | 385.186 | 5564.34 |
 ### Sorted Search Algorithm Results (ms)
 
 | Method | Thousand | Ten-Thousand | Hundred-Thousand | Million | Ten-Million |
 |--------|---------:|-------------:|-----------------:|---------:|------------:|
-| `binary_search` | 0.00474324 | 0.0391673 | 0.309605 | 3.30008 | 32.1291 |
-| `exponential_search` | 0.00710471 | 0.0860673 | 1.4797 | 46.3414 | 505.976 |
-| `binary_search` | 0.00038968 | 0.00237071 | 0.0285588 | 0.646858 | 7.99985 |
-| `jump_search` | 0.00026789 | 0.0005201 | 0.00179218 | 0.00815083 | 0.0556775 |
-| `interpolation_search` | 6.12601e-05 | 4.04999e-05 | 6.402e-05 | 0.00063484 | 7.69398e-05 |
-| `exponential_search` | 0.00763498 | 0.0881087 | 1.50182 | 49.4946 | 513.128 |
-| `fibonacci_search` | 0.00064142 | 0.00081544 | 0.000498 | 0.00095245 | 0.00126403 |
-| `ite_ternary_search` | 0.00023932 | 0.00024076 | 0.00020145 | 0.00043237 | 0.00056089 |
+| `binary_search` | 0.068192 | 0.324659 | 3.33006 | 31.9218 | 316.165 |
+| `exponential_search` | 0.0931368 | 0.991452 | 14.8685 | 476.094 | 5663.05 |
+| `binary_search` | 0.0046494 | 0.0314254 | 0.254365 | 6.79579 | 76.6571 |
+| `jump_search` | 0.0041791 | 0.0056025 | 0.0174276 | 0.0837812 | 0.511914 |
+| `interpolation_search` | 0.0009279 | 0.0004086 | 0.0005051 | 0.000562901 | 0.0008088 |
+| `exponential_search` | 0.0936713 | 1.03244 | 13.7379 | 503.544 | 5702.33 |
+| `fibonacci_search` | 0.0060695 | 0.0071974 | 0.0048775 | 0.0100427 | 0.0121983 |
+| `ite_ternary_search` | 0.0025745 | 0.0033608 | 0.0021682 | 0.0044375 | 0.0055414 |
 
 ## Findings
 Interestingly, neither the Unsorted nor Sorted algorithms are always faster than the other
@@ -199,7 +198,6 @@ When the input size doubles, the following execution time growth is expected.
 | `selection_sort` | 4.920295 | 20.547181 | 83.491448 | 336.256786 | 1358.908434 |
 | `sorted` | 0.003361 | 0.008711 | 0.014693 | 0.030319 | 0.064030 |
 
-## Findings
 
 ## Findings
 
